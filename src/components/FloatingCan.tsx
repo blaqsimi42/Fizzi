@@ -3,7 +3,7 @@
 import { SodaCan, SodaCanProps } from './SodaCan'
 import { Float } from '@react-three/drei'
 import { forwardRef, ReactNode } from 'react'
-import { Group } from 'three/examples/jsm/libs/tween.module.js'
+import type { Group } from 'three'
 
 type FloatingCanProps = {
 flavor?: SodaCanProps["flavor"];
